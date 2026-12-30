@@ -1,3 +1,5 @@
+// SDV503 Assignment 3 
+// Calculates vehicle rental, optional services, discount and change.
 const readline = require("readline");
 const rl = readline.createInterface({ input: process.stdin, output: process.stdout });
 
@@ -66,3 +68,6 @@ function printReceipt() {          //Calculate totals, print the detailed receip
   });
 }
 ask(0);
+console.log("Have a nice trip!")
+console.log("Have a nice trip!");
+rl.close();
